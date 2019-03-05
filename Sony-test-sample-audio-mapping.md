@@ -2,7 +2,7 @@
 * dnxhd
 * audio filter
 
-{
+> {
     "definitions": {
         "profile_name": "mp4_512x288_h265_600kbs",
         "category": "mp4",
